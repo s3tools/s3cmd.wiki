@@ -3,7 +3,7 @@ Please check that your problem is not already listed here before reporting a bug
 
 As of today, the last release of s3cmd is **1.5.2.**
 
-### 1. How to update s3cmd to its last version:
+1. ### 1. How to update s3cmd to its last version:
 The last release of s3cmd can always be downloaded from here:
 [http://s3tools.org/download](http://s3tools.org/download)
 Or the current upstream version can be found in github:
