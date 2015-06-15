@@ -1,17 +1,17 @@
-The purpose of this page is to list the most common known issues and their solutions.
+The purpose of this page is to list the most common known issues and their solutions.  
 Please check that your problem is not already listed here before reporting a bug.
 
 As of today, the last release of s3cmd is **1.5.2.**
 
 ### 1. How to update s3cmd to its last version:
-The last release of s3cmd can always be downloaded from here:
+The last release of s3cmd can always be downloaded from here:  
 [http://s3tools.org/download](http://s3tools.org/download)
 
-Or the current upstream version can be found in github:
+Or the current upstream version can be found in github:  
 [github.com/s3tools/s3cmd](github.com/s3tools/s3cmd) (master branch).
 
 ### 2. Check that your version of s3cmd is not too old
-If s3cmd encounter an error, most of the time you will be able to see your s3cmd version in the generated report.
+If s3cmd encounter an error, most of the time you will be able to see your s3cmd version in the generated report.  
 Example:
 
 ```
@@ -22,7 +22,7 @@ Traceback (most recent call last):
 File "/usr/bin/s3cmd", line 1800, in ?
 main()
 ```
-If your version is older than the last release, please update s3cmd before filling a bug report.
+If your version is older than the last release, please update s3cmd before filling a bug report.  
 Your problem is certainly already fixed in a more recent version.
 
 ### 3. Problem: KeyError: 'elapsed'
