@@ -42,7 +42,47 @@ KeyError: 'elapsed'
 
 Known bug in previous versions. Please upgrade s3cmd version to 1.5.2 or higher.
 
-### 4. I still have a bug and can't find here a solution for it
+### 4. Problem: ParseError: syntax error: line 1, column 0
+Example:
+
+```
+Problem: ParseError: no element found: line 1, column 0
+S3cmd:   1.1.0-beta3
+
+Traceback (most recent call last):
+  File "/usr/bin/s3cmd", line 1800, in <module>
+    main()
+  File "/usr/bin/s3cmd", line 1741, in main
+    cmd_func(args)
+  File "/usr/bin/s3cmd", line 462, in cmd_object_del
+    subcmd_object_del_uri(uri_str)
+  File "/usr/bin/s3cmd", line 488, in subcmd_object_del_uri
+    response = s3.object_delete(S3Uri(item['object_uri_str']))
+  File "/usr/share/s3cmd/S3/S3.py", line 403, in object_delete
+    response = self.send_request(request)
+  File "/usr/share/s3cmd/S3/S3.py", line 613, in send_request
+    e = S3Error(response)
+  File "/usr/share/s3cmd/S3/Exceptions.py", line 48, in __init__
+    tree = getTreeFromXml(response["data"])
+  File "/usr/share/s3cmd/S3/Utils.py", line 69, in getTreeFromXml
+    tree = ET.fromstring(xml)
+  File "/usr/lib/python2.7/xml/etree/ElementTree.py", line 1301, in XML
+    return parser.close()
+  File "/usr/lib/python2.7/xml/etree/ElementTree.py", line 1654, in close
+    self._raiseerror(v)
+  File "/usr/lib/python2.7/xml/etree/ElementTree.py", line 1506, in _raiseerror
+    raise err
+ParseError: no element found: line 1, column 0
+```
+**Solution:**
+
+This error is probably coming from a bad response from the server you are using that doesn't return a xml formatted error response.  
+One of the possible causes of such an issue is when you have a firewall, proxy or load balancer between you and the s3 server that encountered the error and so doesn't return a S3 formatted xml response.
+
+Versions 1.5.2 and higher of s3cmd treat these issues more gracefully and so updating could 
+You might try s3cmd v1.5.2 or higher which handles this a little more elegantly (e.g. w/o crashing).
+
+### 5. I still have a bug and can't find here a solution for it
 Feel free to report it by email to:
 s3tools-bugs@lists.sourceforge.net
 
