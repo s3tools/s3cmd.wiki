@@ -10,6 +10,11 @@ The last release of s3cmd can always be downloaded from here:
 Or the current upstream version can be found in github:  
 [github.com/s3tools/s3cmd](github.com/s3tools/s3cmd) (master branch).
 
+Debian packages in Unstable and Experimental are kept up-to-date.  Ubuntu Universe for very recent distro versions also is kept up-to-date.
+
+Fedora and RHEL/CentOS/Amazon Linux packages are kept up-to-date in the Fedora and EPEL repositories, respectively.
+
+The DEB and RPM repositories at s3tools.org are stale, and should not be used.
 ### 2. Check that your version of s3cmd is not too old
 If s3cmd encounter an error, most of the time you will be able to see your s3cmd version in the generated report.  
 Example:
@@ -82,7 +87,19 @@ One of the possible causes of such an issue is when you have a firewall, proxy o
 Versions 1.5.2 and higher of s3cmd treat these issues more gracefully and so updating could 
 You might try s3cmd v1.5.2 or higher which handles this a little more elegantly (e.g. w/o crashing).
 
-### 5. I still have a bug and can't find here a solution for it
+### 5. Problem: UnicodeWarning: Unicode equal comparison failed to convert both arguments to Unicode - interpreting them as being unequal
+
+Solution: ensure your LANG= environment variable is set to a value with a Unicode locale (not None).  A good value is LANG=en_US.UTF-8.  You must have a unicode locale in order for the python string libraries to properly handle unicode.
+
+Solution: upgrade to v1.5.2 or higher.  Many Unicode bugs have been found and fixed recently.
+
+### 6: Problem: UnicodeEncodeError: 'ascii' codec can't encode character u'\u2022' in position 45: ordinal not in range(128)
+
+Solution: see above UnicodeWarning solution.
+
+
+
+### 7. I still have a bug and can't find here a solution for it
 Feel free to report it by email to:
 s3tools-bugs@lists.sourceforge.net
 
