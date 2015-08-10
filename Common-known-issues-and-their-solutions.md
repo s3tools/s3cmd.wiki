@@ -84,8 +84,8 @@ ParseError: no element found: line 1, column 0
 This error is probably coming from a bad response from the server you are using that doesn't return a xml formatted error response.  
 One of the possible causes of such an issue is when you have a firewall, proxy or load balancer between you and the s3 server that encountered the error and so doesn't return a S3 formatted xml response.
 
-Versions 1.5.2 and higher of s3cmd treat these issues more gracefully and so updating could 
-You might try s3cmd v1.5.2 or higher which handles this a little more elegantly (e.g. w/o crashing).
+Versions 1.5.2 and higher of s3cmd treat these issues more gracefully and so updating could help you figuring out the real origin of your issue.
+Please try s3cmd v1.5.2 or higher which handles this a little more elegantly (e.g. w/o crashing).
 
 ### 5. Problem: UnicodeWarning: Unicode equal comparison failed to convert both arguments to Unicode - interpreting them as being unequal
 
