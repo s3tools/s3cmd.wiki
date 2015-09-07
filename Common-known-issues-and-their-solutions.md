@@ -97,9 +97,20 @@ Solution: upgrade to v1.5.2 or higher.  Many Unicode bugs have been found and fi
 
 Solution: see above UnicodeWarning solution.
 
+### 7: Problem: s3cmd not working with a bucket in the "cn-north-1" region
 
+Solution:
+For this location where buckets are located in china, you need to set specific domain parameters.
+Set the following parameters in your .s3cfg configuration file:
+```
+bucket_location = cn-north-1
+host_base = s3.cn-north-1.amazonaws.com.cn
+host_bucket = %(bucket)s.s3.cn-north-1.amazonaws.com.cn
+website_endpoint = http://%(bucket)s.s3-website-%(location)s.amazonaws.com.cn/
+```
+(_Thanks to wbchn for this solution_)
 
-### 7. I still have a bug and can't find here a solution for it
+### 8. I still have a bug and can't find here a solution for it
 Feel free to report it by email to:
 s3tools-bugs@lists.sourceforge.net
 
