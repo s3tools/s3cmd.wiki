@@ -27,8 +27,9 @@ or to run your own server or gateway.
 
 ### LeoFS
 "How to" link:  
-<https://leo-project.net/leofs/docs-old/s3api_client/s3_client_s3cmd.html>
-Limitations: Only "signature v2" supported  
+<https://leo-project.net/leofs/docs-old/s3api_client/s3_client_s3cmd.html>  
+Limitations:
+* Only "signature v2" supported  
 > signature_v2 = False 
 
 ***
@@ -49,7 +50,8 @@ Limitations: Only "signature v2" supported
 ### RiakCS
 "How to" link:  
 http://docs.basho.com/riak/cs/2.1.1/cookbooks/configuration/s3-client/  
-Limitations: Only "signature v2" supported  
+Limitations:
+* Only "signature v2" supported  
 > signature_v2 = False 
 
 ***
