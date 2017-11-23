@@ -21,6 +21,15 @@ In this section will be listed cloud services.
 
 ***
 
+### Microsoft Azure (via a Minio Gateway)
+s3cmd can be used with Azure by using a local or hosted Minio instance as an API gateway.
+
+"How to" link:  
+<https://open.microsoft.com/2017/11/09/s3cmd-amazon-s3-compatible-apps-azure-storage/>
+
+
+***
+
 # S3 compatible software stacks
 In this section will be listed softwares that can be used to provide a S3 compatible API
 or to run your own server or gateway.
