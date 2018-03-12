@@ -18,6 +18,11 @@ In this section will be listed cloud services.
 "How to" link:  
 <https://help.dreamhost.com/hc/en-us/articles/215916627-S3cmd>
 
+***
+
+###  IBM Cloud Object Storage (COS) S3
+"How to" link:  
+<https://knowledgelayer.softlayer.com/procedure/connecting-cos-s3-using-s3cmd>
 
 ***
 
