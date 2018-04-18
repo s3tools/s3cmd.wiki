@@ -110,7 +110,55 @@ website_endpoint = http://%(bucket)s.s3-website-%(location)s.amazonaws.com.cn/
 ```
 (_Thanks to wbchn for this solution_)
 
-### 8. I still have a bug and can't find here a solution for it
+### 8: Problem: Forbidden/access denied error when doing mv/cp operation
+
+Solution: Check the policy of your user to ensure that you have all the required permissions.
+
+The following policy should provide all the necessary permissions needed for all s3cmd operations:
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "Stmt123456",
+            "Effect": "Allow",
+            "Action": [
+                "s3:ListAllMyBuckets"
+            ],
+            "Resource": [
+                "arn:aws:s3:::*"
+            ]
+        },
+        {
+            "Sid": "Stmt123457",
+            "Effect": "Allow",
+            "Action": [
+                "s3:ListBucket",
+                "s3:ListBucketMultipartUploads",
+                "s3:GetBucketLocation",
+                "s3:AbortMultipartUpload",
+                "s3:GetObjectAcl",
+                "s3:GetObjectVersion",
+                "s3:DeleteObject",
+                "s3:DeleteObjectVersion",
+                "s3:GetObject",
+                "s3:PutObjectAcl",
+                "s3:PutObject",
+                "s3:GetObjectVersionAcl"
+            ],
+            "Resource": [
+                "arn:aws:s3:::my_bucket",
+                "arn:aws:s3:::my_bucket/*"
+            ]
+        }
+    ]
+}
+where my_bucket is the bucket where I need to manage files though s3cmd
+``` 
+
+(_Thanks to rorra of SO for this solution: https://stackoverflow.com/a/30351767/1228040)
+
+### 9. I still have a bug and can't find here a solution for it
 Feel free to report it by email to:
 s3tools-bugs@lists.sourceforge.net
 
