@@ -32,6 +32,12 @@ s3cmd can be used with Azure by using a local or hosted Minio instance as an API
 "How to" link:  
 <https://open.microsoft.com/2017/11/09/s3cmd-amazon-s3-compatible-apps-azure-storage/>
 
+***
+
+### Scaleway Object Storage
+
+"How to" link:  
+<https://www.scaleway.com/docs/object-storage-with-s3cmd/>
 
 ***
 
