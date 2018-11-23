@@ -72,6 +72,6 @@ Limitations:
 http://docs.basho.com/riak/cs/2.1.1/cookbooks/configuration/s3-client/  
 Limitations:
 * Only "signature v2" supported  
-> signature_v2 = False 
+> signature_v2 = True 
 
 ***
