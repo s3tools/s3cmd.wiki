@@ -8,7 +8,7 @@ The last release of s3cmd can always be downloaded from here:
 [http://s3tools.org/download](http://s3tools.org/download)
 
 Or the current upstream version can be found in github:  
-[github.com/s3tools/s3cmd](github.com/s3tools/s3cmd) (master branch).
+[https://github.com/s3tools/s3cmd](https://github.com/s3tools/s3cmd) (master branch).
 
 Debian packages in Unstable and Experimental are kept up-to-date.  Ubuntu Universe for very recent distro versions also is kept up-to-date.
 
