@@ -1,4 +1,4 @@
-Welcome to the s3cmd Wiki!
+Welcome to the **s3cmd Wiki**!
 
 Pages:
 
