@@ -1,9 +1,11 @@
+## What is a MIME type and why using the Content-Type header?
 When a file is uploaded to a S3 server, the client can indicate its **media type** (MIME type) the `Content-Type` header.  
 (More info about media types can be found here: [MIME types definition (Mozilla docs)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
 
 This type info is not strictly needed, but it can be useful to render the right content when the resource is directly accessed by a web browser through it's URL.
 
 ***
+## Why the guessed MIME type is sometimes wrong?
 
 Often, issues are reported by users when the automatically selected "media type" is not the one that they are expecting.  
 This is the case, for example, when an user is expecting "application/javascript" to be used, but that this file is uploaded with the "text/plain" type.
@@ -47,12 +49,33 @@ knownfiles = [
     "/usr/local/etc/mime.types",                # Apache 1.3
     ]
 ```
-The format of a line is: `MIME/TYPE  [...TAB...]   extensions`.  
+The format of a line is:
+```
+MIME/TYPE  [...TAB...]   extensions.
+```
 For example:
 ```
 application/x-yaml                                yml yaml
 ```
 
+In most distributions, the file `/etc/mime.types` is already pre-filled by some packages.
+For example, for Debian linux, it is `mime-support` and for Fedora it is `mailcap`.
+
+
+***
+## Configure locally a "mime-magic" pattern recognition rule 
+
+The "Magic" file recognition rules are based on "content" patterns that have to find inside files.  
+For example, if the string "PNG" is found in the first bytes of a file, it will be identified as a PNG image.
+And so, it will be associated with the "image/png" mime type.
+
+For this task, s3cmd is using one of multiple magic python libraries that could be installed on the machine (python-magic, filemagic, ...) but most of them will be using the database rules of the "shared-mime-info" project/package.
+
+In addition to the default rules, additional custom rules can be added in the file `/etc/magic`.  
+More info about the syntax (that is a little bit complex) can be found here:  
+[magic - Format of the /etc/magic file (IBM)](https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4.bpxa500/mgc.htm)
+
+Inside **s3cmd** source, there is a [`magic`](https://github.com/s3tools/s3cmd/blob/master/magic) sample file, that can be used to improve the detection of the media types of commonly used web content files.
 
 
 
