@@ -158,7 +158,17 @@ where my_bucket is the bucket where I need to manage files though s3cmd
 
 (_Thanks to rorra of SO for this solution: https://stackoverflow.com/a/30351767/1228040)
 
-### 9. I still have a bug and can't find here a solution for it
+### 9. Problem: My file is uploaded with an incorrect mime-type or Content-Type
+Help on this topic can be found in the following wiki page: 
+[[Understand Content Type, Mime type guessing and Magic]]
+
+### 10. Problem: An uploaded file is displayed instead of being downloaded when I use its URL and try to access to it with my browser
+
+Solution: When you upload the file, you have to ensure to set the **"Content-Disposition"** to **"attachment"**, if you want to be sure that an url direct access to the file with a browser will "download" this file and not render it.  
+(Note: It is useless to try to set a specific Content-Type to achieve this purpose)
+
+
+### 11. I still have a bug and can't find here a solution for it
 Feel free to report it by email to:
 s3tools-bugs@lists.sourceforge.net
 
