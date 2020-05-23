@@ -41,6 +41,13 @@ s3cmd can be used with Azure by using a local or hosted Minio instance as an API
 
 ***
 
+### Vultr Object Storage
+
+"How to" link:  
+<https://www.vultr.com/docs/how-to-use-s3cmd-with-vultr-object-storage>
+
+***
+
 # S3 compatible software stacks
 In this section will be listed softwares that can be used to provide a S3 compatible API
 or to run your own server or gateway.
