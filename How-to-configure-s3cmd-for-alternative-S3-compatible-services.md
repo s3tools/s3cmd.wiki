@@ -48,6 +48,13 @@ s3cmd can be used with Azure by using a local or hosted Minio instance as an API
 
 ***
 
+### Wasabi S3
+
+Knowledge Base Article:
+<https://wasabi-support.zendesk.com/hc/en-us/articles/115001757791-How-do-I-use-s3cmd-with-Wasabi->
+
+***
+
 # S3 compatible software stacks
 In this section will be listed softwares that can be used to provide a S3 compatible API
 or to run your own server or gateway.
