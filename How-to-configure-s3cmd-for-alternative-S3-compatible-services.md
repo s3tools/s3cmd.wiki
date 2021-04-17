@@ -30,6 +30,8 @@ In this section will be listed cloud services.
 "How to" link:
 <https://www.linode.com/docs/guides/how-to-use-object-storage/>
 
+***
+
 ### Microsoft Azure (via a Minio Gateway)
 s3cmd can be used with Azure by using a local or hosted Minio instance as an API gateway.
 
