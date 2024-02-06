@@ -1,1 +1,0 @@
-GSoC 2019 Ideas
