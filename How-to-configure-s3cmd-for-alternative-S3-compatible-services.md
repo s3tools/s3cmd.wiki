@@ -40,6 +40,12 @@ s3cmd can be used with Azure by using a local or hosted Minio instance as an API
 
 ***
 
+### OVHcloud Object Storage
+"How to" link:  
+<https://help.ovhcloud.com/csm/en-public-cloud-storage-s3-s3cmd?id=kb_article_view&sysparm_article=KB0047489>
+
+***
+
 ### Scaleway Object Storage
 
 "How to" link:  
